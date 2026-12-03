@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         小红书网页版 · 一键回顶/触底 + 首赞速查
 // @namespace    xhs-scroll-buttons
-// @version      1.3.0
+// @version      1.3.1
 // @description  ①返回顶部 ②滚动触底 ③首赞速查：自动滚动让页面自然加载，同时在启动前挂钩旁路收集每页接口响应，以接口的 has_more=false 精确判断真正到底，锁定第一条点赞（虚拟滚动下"高度不变"不可靠，已弃用该判据）。
 // @match        https://www.xiaohongshu.com/*
 // @match        https://xiaohongshu.com/*
@@ -13,7 +13,7 @@
 (function () {
   'use strict';
 
-  const VERSION = '1.3.0';
+  const VERSION = '1.3.1';
   const LOG = (...a) => console.log('%c[XHS首赞]', 'color:#ff2d55;font-weight:bold', ...a);
 
   /* ====== 可调参数 ====== */
